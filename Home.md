@@ -1,0 +1,2 @@
+Welcome to the myblog wiki!
+![GitHub image](https://www.google.com/imgres?imgurl=https%3A%2F%2Fassets-cdn.github.com%2Fimages%2Fmodules%2Fopen_graph%2Fgithub-octocat.png&imgrefurl=https%3A%2F%2Fgithub.com%2F&docid=SZgkdCZ5k2vZ_M&tbnid=KKYZyyfNJdIycM%3A&vet=10ahUKEwiItJnjnL_bAhVXHzQIHfvpCdsQMwhoKAEwAQ..i&w=1200&h=630&bih=734&biw=1325&q=github&ved=0ahUKEwiItJnjnL_bAhVXHzQIHfvpCdsQMwhoKAEwAQ&iact=mrc&uact=8)
